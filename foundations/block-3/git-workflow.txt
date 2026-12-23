@@ -1,0 +1,46 @@
+GIT AND GITHUB WORKFLOW
+
+1. Start with the main branch.
+2. Create a feature branch.
+3. Make changes to project files.
+4. Stage changes using git add.
+5. Commit changes using git commit.
+6. Push changes to GitHub using git push.
+7. Create a Pull Request.
+8. Request a teammate to review the code.
+9. Get approval from the teammate.
+10. Merge the Pull Request into main.
+11. Resolve merge conflicts if they occur.
+12. Verify the final changes.
+
+GIT WORKFLOW SUMMARY
+
+Main Branch
+     |
+Feature Branch
+     |
+Make Changes
+     |
+Commit
+     |
+Push to GitHub
+     |
+Create Pull Request
+     |
+Code Review
+     |
+Approval
+     |
+Merge into Main
+
+MERGE CONFLICT RESOLUTION
+
+1. Identify the conflicted file.
+2. Open it in VS Code.
+3. Review both versions.
+4. Remove conflict markers.
+5. Keep the correct combined content.
+6. Save the file.
+7. Run git add.
+8. Run git commit.
+9. Push the resolved branch.
