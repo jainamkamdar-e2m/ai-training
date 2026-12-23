@@ -29,3 +29,7 @@ git push -u origin feature/block-3
 Never upload real API keys, passwords, or tokens to GitHub.
 
 Use .env for real secrets and .env.example for placeholder values.
+
+#Changes for PR
+
+This line is changed to make a PR.
