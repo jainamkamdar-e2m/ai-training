@@ -1,0 +1,84 @@
+2.
+HTTP Status Codes
+200 – OK
+- Meaning: The request was successful.
+- What my code should do: Use the response data.
+201 – Created
+- Meaning: A new resource was successfully created.
+- What my code should do: Save or display the newly created resource.
+204 – No Content
+- Meaning: The request was successful, but there is no response body.
+- What my code should do: Treat it as successful without trying to read response data.
+400 – Bad Request
+- Meaning: The request contains invalid data.
+- What my code should do: Check the request and correct the data.
+401 – Unauthorized
+- Meaning: Authentication is missing or invalid.
+- What my code should do: Check the login details or API key.
+403 – Forbidden
+- Meaning: I am not allowed to access this resource.
+- What my code should do: Check my permissions.
+404 – Not Found
+- Meaning: The requested resource does not exist.
+- What my code should do: Check the URL or resource ID.
+409 – Conflict
+- Meaning: The request conflicts with the current resource state.
+- What my code should do: Check the existing data before trying again.
+422 – Unprocessable Entity
+- Meaning: The request format is correct, but the data fails validation.
+- What my code should do: Fix the invalid fields and submit again.
+429 – Too Many Requests
+- Meaning: Too many requests were sent in a short time.
+- What my code should do: Wait before sending another request.
+500 – Internal Server Error
+- Meaning: Something went wrong on the server.
+- What my code should do: Try again later and report the error if it continue
+
+
+3.
+Task 3 – JWT Decoding
+
+Decoded JWT Payload:
+
+{
+  "sub": "123",
+  "name": "John Doe",
+  "iat": 1516239022
+}
+Explanation:
+A JWT has three parts: Header, Payload and Signature. The payload contains information like the user ID, name and issued time.
+The payload is encoded, not encrypted. If I edit the payload, the signature becomes invalid because the signature was created using the original data. The server checks the signature again and rejects the token if it has been changed.
+
+
+5.
+MCP ARCHITECTURE
+
++----------------------+
+|         HOST         |
+|     AI Assistant     |
++----------+-----------+
+           |
+           v
++----------------------+
+|     MCP CLIENT       |
++----------+-----------+
+           |
+           v
++----------------------+
+|      MCP SERVER      |
+|                      |
+|  1. get_post()       |
+|  2. count_posts()    |
++----------+-----------+
+           |
+           v
++----------------------+
+|   JSONPlaceholder    |
+|       API            |
++----------------------+
+
+
+SUCCESSFUL TOOL CALL:
+The assistant used get_post() with ID 1.
+The MCP server fetched the post and returned
+the result to the assistant.
